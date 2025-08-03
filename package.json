@@ -6,12 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "lint": "eslint ."
   },
-  "homepage": "https://github.com/GouniRani29.github.io/projecttask1",
+  
   "dependencies": {
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
